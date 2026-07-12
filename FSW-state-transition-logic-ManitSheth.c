@@ -23,7 +23,7 @@ void state_transition(){
     cmd_echo=get_telemetry_cmdEcho();
     alt_current=altitude_sensor_reading();
     peak_altitude=(peak_altitude<alt_current)?alt_current:peak_altitude;
-    //vel=distance/time;distance in 1s = alt_current-alr_prev
+    //vel=distance/time,distance in 1s = alt_current-alr_prev
     vel_y=alt_current-alt_prev;
     if (strcmp(cmd_echo,"CAL")==0){
         state="LAUNCH_PAD";
