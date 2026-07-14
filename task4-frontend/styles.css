@@ -33,7 +33,7 @@ body {
 .section {
 
     background-color: #0B0E14;
-    border-bottom: 1px solid #1f2735;
+    border: 1px solid #1f2735;
     border-radius: 8px;
     padding: 2.5%;
     margin-bottom: 1.5rem;
